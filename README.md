@@ -73,10 +73,10 @@ DNA Compute opens from the dashboard and from Research Tools. Every calculation 
 
 ## Quality
 
-- `flutter analyze`: no errors (only pre-existing style infos and warnings remain)
+- `flutter analyze`: no errors
 - Test suite: 87 tests passing
 
-## Roadmap
+## Roadmap (planned)
 
 | Target date | Milestone |
 | --- | --- |
